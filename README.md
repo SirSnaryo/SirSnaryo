@@ -6,7 +6,7 @@
 
 # SirSnaryo
 
-**Minecraft developer · Server expert**
+**Full-Stack Developer**
 
 You might be here to learn more about me or because you'd like to work with me. I'm mainly a Minecraft developer, but I can also help with websites, Discord bots, and other projects.
 
